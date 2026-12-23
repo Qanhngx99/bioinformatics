@@ -1,0 +1,15 @@
+﻿dataset,method,check,n_branches_m4,n_branches_lib,exact_matches,max_abs_diff,status,note
+"Toy_A-E_20nt (n=5, B=100)",upgma,Branch support vs Bio.Phylo.Consensus.get_support,3,3,3,0.0,MATCH,Biopython 1.88 (rooted clades)
+"Toy_A-E_20nt (n=5, B=100)",upgma,Consensus (>50%) vs Bio.Phylo.Consensus.majority_consensus (raw),3,3,3,0.0,MATCH,Exact clade match
+"Toy_A-E_20nt (n=5, B=100)",upgma,Consensus (>50%) vs Biopython _clade_to_bitstr (sorted taxa),3,3,3,0.0,MATCH,Khớp tuyệt đối 100% sau khi dùng danh sách taxon đã sắp xếp chuẩn (như get_support).
+"Toy_A-E_20nt (n=5, B=100)",nj,Branch support vs Bio.Phylo.Consensus.get_support (unrooted raw),2,2,1,0.6,DIFF_EXPLAINED,Biopython get_support so khớp theo clade có gốc; cây NJ không gốc đổi vị trí gốc ngầm nên Biopython đếm thiếu nếu chưa đồng nhất outgroup.
+"Toy_A-E_20nt (n=5, B=100)",nj,Branch support vs Bio.Phylo.Consensus.get_support (outgroup-anchored at A),2,2,2,0.0,MATCH,Khớp tuyệt đối khi chuẩn hóa cùng outgroup để đối chiếu split không gốc.
+"Toy_A-E_20nt (n=5, B=100)",nj,Consensus (>50%) vs Bio.Phylo.Consensus.majority_consensus (raw),2,2,1,2.0,DIFF_EXPLAINED,"Lỗi _tree_to_bitstrs chưa sắp xếp taxon + gốc ngầm NJ thay đổi trong Biopython 1.88; M4_only=1, Bio_only=1."
+"Toy_A-E_20nt (n=5, B=100)",nj,Consensus (>50%) vs Biopython _clade_to_bitstr (sorted taxa + outgroup A),2,2,2,0.0,MATCH,Khớp tuyệt đối 100% tập split đồng thuận (>50%) khi chuẩn hóa thứ tự lá và outgroup.
+"HA_H1N1 M2+M4 (n=100, B=100)",upgma,Branch support vs Bio.Phylo.Consensus.get_support,98,98,98,0.0,MATCH,Biopython 1.88 (rooted clades)
+"HA_H1N1 M2+M4 (n=100, B=100)",upgma,Consensus (>50%) vs Bio.Phylo.Consensus.majority_consensus (raw),40,21,5,51.0,DIFF_EXPLAINED,"Lỗi đã xác định trong Biopython 1.88 (_tree_to_bitstrs dùng thứ tự lá chưa sắp xếp theo từng cây thay vì danh sách taxon cố định); M4_only=35, Bio_only=16."
+"HA_H1N1 M2+M4 (n=100, B=100)",upgma,Consensus (>50%) vs Biopython _clade_to_bitstr (sorted taxa),40,40,40,0.0,MATCH,Khớp tuyệt đối 100% sau khi dùng danh sách taxon đã sắp xếp chuẩn (như get_support).
+"HA_H1N1 M3+M4 (n=100, B=100)",nj,Branch support vs Bio.Phylo.Consensus.get_support (unrooted raw),97,97,69,0.13,DIFF_EXPLAINED,Biopython get_support so khớp theo clade có gốc; cây NJ không gốc đổi vị trí gốc ngầm nên Biopython đếm thiếu nếu chưa đồng nhất outgroup.
+"HA_H1N1 M3+M4 (n=100, B=100)",nj,Branch support vs Bio.Phylo.Consensus.get_support (outgroup-anchored at GQ421199_1),97,97,97,0.0,MATCH,Khớp tuyệt đối khi chuẩn hóa cùng outgroup để đối chiếu split không gốc.
+"HA_H1N1 M3+M4 (n=100, B=100)",nj,Consensus (>50%) vs Bio.Phylo.Consensus.majority_consensus (raw),71,3,1,72.0,DIFF_EXPLAINED,"Lỗi _tree_to_bitstrs chưa sắp xếp taxon + gốc ngầm NJ thay đổi trong Biopython 1.88; M4_only=70, Bio_only=2."
+"HA_H1N1 M3+M4 (n=100, B=100)",nj,Consensus (>50%) vs Biopython _clade_to_bitstr (sorted taxa + outgroup GQ421199_1),71,71,71,0.0,MATCH,Khớp tuyệt đối 100% tập split đồng thuận (>50%) khi chuẩn hóa thứ tự lá và outgroup.

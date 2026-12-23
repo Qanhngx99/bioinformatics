@@ -1,0 +1,101 @@
+accession,strain,year,country,region,host,length,group
+GQ421199.1,A/Ancona/01/2009,2009,Italy,Europe,Homo sapiens,1701,2009
+HM006719.1,A/Xian/010/2009,2009,China,Asia,Homo sapiens,1701,2009
+JF429402.1,A/Lyon/969/2009,2009,France,Europe,Homo sapiens,1701,2009
+JN588777.1,A/Cambodia/T075/2009,2009,Cambodia,Asia,Homo sapiens,1701,2009
+JN588778.1,A/Cambodia/T093/2009,2009,Cambodia,Asia,Homo sapiens,1701,2009
+JQ431198.1,A/Reunion/0215-4-M1E/2009,2009,France,Europe,Homo sapiens,1701,2009
+JQ431200.1,A/Reunion/0116-3-M1E/2009,2009,France,Europe,Homo sapiens,1701,2009
+JQ431206.1,A/Reunion/1722-7-M1E/2009,2009,France,Europe,Homo sapiens,1701,2009
+JQ431217.1,A/Reunion/1632-5-M1E/2009,2009,France,Europe,Homo sapiens,1701,2009
+JQ431218.1,A/Reunion/1709-4-M2E/2009,2009,France,Europe,Homo sapiens,1701,2009
+JX625235.1,A/Paraguay/138HCl/2009,2009,Paraguay,South America,Homo sapiens,1701,2009
+JX625238.1,A/Paraguay/153HCl/2009,2009,Paraguay,South America,Homo sapiens,1701,2009
+JX625240.1,A/Paraguay/171HCl/2009,2009,Paraguay,South America,Homo sapiens,1701,2009
+KF849767.1,A/Thailand/SirirajICRC_CBI_2/2009,2009,Thailand,Asia,Homo sapiens,1701,2009
+JN588788.1,A/Cambodia/U045/2010,2010,Cambodia,Asia,Homo sapiens,1701,2010
+JN588792.1,A/Cambodia/U132/2010,2010,Cambodia,Asia,Homo sapiens,1701,2010
+JN588793.1,A/Cambodia/U216/2010,2010,Cambodia,Asia,Homo sapiens,1701,2010
+JN588796.1,A/Cambodia/U223/2010,2010,Cambodia,Asia,Homo sapiens,1701,2010
+JN588797.1,A/Cambodia/U301/2010,2010,Cambodia,Asia,Homo sapiens,1701,2010
+JN588800.1,A/Cambodia/U308/2010,2010,Cambodia,Asia,Homo sapiens,1701,2010
+JN588803.1,A/Cambodia/U372/2010,2010,Cambodia,Asia,Homo sapiens,1701,2010
+JN613301.1,A/Ankara/01/2010,2010,Turkey,Asia,Homo sapiens,1701,2010
+JQ714167.1,A/Tianjinnankai/SWL49/2010,2010,China,Asia,Homo sapiens,1701,2010
+KF849773.1,A/Thailand/SirirajICRC_SEA-002(34)/2010,2010,Thailand,Asia,Homo sapiens,1701,2010
+KF849775.1,A/Thailand/SirirajICRC_SEA-003(34)/2010,2010,Thailand,Asia,Homo sapiens,1701,2010
+KF849780.1,A/Thailand/SirirajICRC_BKK_1/2010,2010,Thailand,Asia,Homo sapiens,1701,2010
+KM885028.1,A/Khargone/293/2010,2010,India,Asia,Homo sapiens,1701,2010
+KC020363.1,A/Cambodia/V0601312/2011,2011,Cambodia,Asia,Homo sapiens,1701,2011
+KC020365.1,A/Cambodia/V0721310/2011,2011,Cambodia,Asia,Homo sapiens,1701,2011
+KC020367.1,A/Cambodia/V1005346/2011,2011,Cambodia,Asia,Homo sapiens,1701,2011
+KF849786.1,A/Thailand/SirirajICRC_NMA_2/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KF849787.1,A/Thailand/SirirajICRC_NMA_3/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KF849789.1,A/Thailand/SirirajICRC_NMA_5/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KF849790.1,A/Thailand/SirirajICRC_NMA_6/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KF849791.1,A/Thailand/SirirajICRC_NMA_7/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KF849798.1,A/Thailand/SirirajICRC_NMA_14/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KF849799.1,A/Thailand/SirirajICRC_NMA_15/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KF849800.1,A/Thailand/SirirajICRC_NMA_16/2011,2011,Thailand,Asia,Homo sapiens,1701,2011
+KJ943428.1,A/Santiago/p19d1/2011,2011,Chile,South America,Homo sapiens,1701,2011
+KJ943478.1,A/Santiago/p15d1/2011,2011,Chile,South America,Homo sapiens,1701,2011
+KM885030.1,A/Bhopal/1613/2011,2011,India,Asia,Homo sapiens,1701,2011
+JQ768353.1,A/Tomsk/IIV-19/2012,2012,Russia,Europe,Homo sapiens,1701,2012
+JX046926.1,A/Moscow/IIV-45/2012,2012,Russia,Europe,Homo sapiens,1701,2012
+KC894815.1,A/India/Gwl-06/2012,2012,India,Asia,Homo sapiens,1701,2012
+KF551082.1,A/Ontario/003/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KF551085.1,A/Ontario/008/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KF551086.1,A/Ontario/010/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KF551088.1,A/Ontario/013/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KF551089.1,A/Ontario/016/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KF551090.1,A/Ontario/018/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KF551092.1,A/Ontario/022/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KF551093.1,A/Ontario/023/2012,2012,Canada,North America,Homo sapiens,1701,2012
+KM885032.1,A/Harda/1718/2012,2012,India,Asia,Homo sapiens,1701,2012
+KM885033.1,A/Jabalpur/1737/2012,2012,India,Asia,Homo sapiens,1701,2012
+KF683625.1,A/India/GWL-13/2013,2013,India,Asia,Homo sapiens,1701,2013
+KF886365.1,A/Ontario/034/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886366.1,A/Ontario/043/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886367.1,A/Ontario/020/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886370.1,A/Ontario/029/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886373.1,A/Ontario/033/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886374.1,A/Ontario/024/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886376.1,A/Ontario/045/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886378.1,A/Ontario/040/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886380.1,A/Ontario/011/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KF886381.1,A/Ontario/026/2013,2013,Canada,North America,Homo sapiens,1701,2013
+KJ645780.1,A/Gainesville/09/2013,2013,USA,North America,Homo sapiens,1701,2013
+KJ645781.1,A/Gainesville/10/2013,2013,USA,North America,Homo sapiens,1701,2013
+KJ645782.1,A/Gainesville/03/2014,2014,USA,North America,Homo sapiens,1701,2014
+KJ645783.1,A/Gainesville/04/2014,2014,USA,North America,Homo sapiens,1701,2014
+KJ645784.1,A/Gainesville/06/2014,2014,USA,North America,Homo sapiens,1701,2014
+KJ645785.1,A/Gainesville/07/2014,2014,USA,North America,Homo sapiens,1701,2014
+KJ946415.1,A/Shanghai/Mix1/2014,2014,China,Asia,Homo sapiens,1701,2014
+KM607860.1,A/Shanghai/6109T/2014,2014,China,Asia,Homo sapiens,1701,2014
+KU517808.1,A/Gainesville/01/2015,2015,USA,North America,Homo sapiens,1701,2015
+KX078485.1,A/India/DRDE_GWL84/2015,2015,India,Asia,Homo sapiens,1701,2015
+KX078501.1,A/India/DRDE_GWL672/2015,2015,India,Asia,Homo sapiens,1701,2015
+KX088385.1,A/Van/01/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX088386.1,A/Ankara/01/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX088388.1,A/Ankara/03/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX088389.1,A/Ankara/04/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX088390.1,A/Ankara/05/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX214543.1,A/Izmir/01/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX214545.1,A/Ankara/06/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX214547.1,A/Adana/02/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX214551.1,A/Adana/07/2015,2015,Turkey,Asia,Homo sapiens,1701,2015
+KX789417.1,A/India/Kol-S4163/2015,2015,India,Asia,Homo sapiens,1701,2015
+KX789441.1,A/India/Kol-S4659/2015,2015,India,Asia,Homo sapiens,1701,2015
+KU758919.1,A/Gainesville/01/2016,2016,USA,North America,Homo sapiens,1701,2016
+KU758923.1,A/Gainesville/02/2016,2016,USA,North America,Homo sapiens,1701,2016
+KU762414.1,A/Gainesville/03/2016,2016,USA,North America,Homo sapiens,1701,2016
+KU762417.1,A/Gainesville/04/2016,2016,USA,North America,Homo sapiens,1701,2016
+KX088395.1,A/Ankara/13/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097037.1,A/Cankiri/02/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097038.1,A/Ankara/15/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097040.1,A/Kirikkale/01/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097042.1,A/Antalya/01/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097045.1,A/Adana/12/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097046.1,A/Adana/13/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097047.1,A/Adana/14/2016,2016,Turkey,Asia,Homo sapiens,1701,2016
+KX097048.1,A/Adana/15/2016,2016,Turkey,Asia,Homo sapiens,1701,2016

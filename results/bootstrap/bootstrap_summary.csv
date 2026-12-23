@@ -1,0 +1,3 @@
+﻿method,tree_type,n_taxa,B,seed,total_original_branches,mean_support_pct,median_support_pct,min_support_pct,max_support_pct,n_support_ge_90,n_support_70_to_89,n_support_51_to_69,n_support_le_50,pct_ge_70,pct_gt_50,consensus_resolved_branches,consensus_branches_not_in_orig
+upgma,rooted (clades),100,100,42,98,43.78,43.5,1.0,100.0,5,13,22,58,18.37,40.82,40,0
+nj,unrooted (splits),100,100,42,97,60.28,61.0,6.0,100.0,19,18,34,26,38.14,73.2,71,0
