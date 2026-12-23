@@ -35,24 +35,3 @@ python -m venv .venv
 .venv\Scripts\activate          # Linux/macOS: source .venv/bin/activate
 pip install -r requirements.txt
 ```
-
-## Cách chạy (lấy từ [src/bootstrap/README.md](src/bootstrap/README.md))
-
-Chạy từ thư mục gốc của project:
-
-```powershell
-# Chạy 13 unit & integration test
-python -m pytest -v tests/test_m4_bootstrap.py
-
-# Ví dụ nhỏ A-E (20 nt, B=4) và ví dụ polytomy
-python scripts/manual_example_m4.py
-
-# Toàn trình M1 -> M2 -> M3 -> M4 (B=100, seed=42, khoảng 5,5 phút)
-python -u scripts/run_m4.py
-
-# Tái tạo nhanh kiểm chứng, bảng tổng hợp và hình từ 100 cây bootstrap đã lưu (khoảng 15 giây)
-python -u scripts/run_m4.py --use-cached-boots
-```
-
-Lưu ý: `run_m4.py` ghi đè các file trong `trees/`, `results/bootstrap/`, `figures/`. Các cột thời gian và bộ nhớ trong `results/bootstrap/benchmark_*.csv` thay đổi theo máy.
-
